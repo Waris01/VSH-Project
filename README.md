@@ -6,3 +6,17 @@ When using the MATLAB code, make sure all subfolders are on the MATLAB path. Fur
 
 ## Repository structure
 The repository is structured into three main branches: CST Files, Matlab code and Measurements.
+
+### CST Files
+Folder containing all files created in/ produced by/ relevant to CST. This branch contains subfolders:
+* Measurements: Simulated near- & far-field scans for the 2x2 array and broadside scans of the 4x4 array. The monitor settings are also included.
+* Models: Patch array models for various size configurations, created in CST.
+* Patterns: Some broadside scans for two patch array configurations.
+
+### Matlab code
+
+
+### Measurements
+This branch contains physically measured field data. This branch contains subfolders:
+* 8x8 measurements: Measured near-field data of an 8x8 array (one patch active at a time), constructed of patches similar to those used in the PHARA tile. This data is used for validation of the theoretical kernel method in the Validation8x8Elements.m file.
+* PHARA Scanning: Measured near-field scans of the PHARA tile. Used in the Kernel_GP.m file. 
