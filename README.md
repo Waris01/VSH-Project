@@ -1,4 +1,4 @@
-# VSH-Project
+# VSH-Project: Vector Spherical Harmonic Analysis of Polarimetric Phased Array Scanning
 Code and data repository for the VSH project.
 
 When using the Matlab code, make sure all files and subfolders are on the Matlab path. Furthermore, individual scripts should be run from the project's root directory, which contains all relevant folders and dependencies.
@@ -28,7 +28,7 @@ All SWE/VSH related code is contained in this folder. The folder divides into tw
 ##### Main (functions)
 Folder containing the SWE/VSH machinery functions. It is divided as:
 * Core (evalSWE.m, farFieldSWE.m, fitSWE.m, legendreNorm.m, loadNearField.m, swfModes.m): Containing the main functions relevant to the SWE/VSH machinery, based on the work of J. Hanssen (source [2] in the report), as explained in section 3 of the report.
-* Legacy VSH (dLegendre_dx.m, forwardVSH, sphHarmDeriv.m, sphHarmDeriv.m, sphHarmConj.m, vshFromSWE.m): Containing more functions relevant to the SWE/ VSH machinery, some files based on the repository of T. Dash (source [7] of the report).
+* Legacy VSH (dLegendre_dx.m, forwardVSH, sphHarmDeriv.m, sphHarmDeriv.m, sphHarmConj.m, vshFromSWE.m): Containing more functions relevant to the SWE/ VSH machinery, some files based on the repository of T. Dash (source [7] in the report).
 
 ##### Scripts   
 
