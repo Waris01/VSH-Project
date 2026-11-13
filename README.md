@@ -17,7 +17,20 @@ Folder containing all files created in/ produced by/ relevant to CST. This branc
 Folder containing all Matlab code, it includes subfolders: Field related and SWE related.
 
 #### Field related
+Three scripts are located inside this folder:
+* AF16x16.m: Uses the analytical array factor (see report section 2: CST simulations) to calculate the theoretical far-field of the 16x16 PHARA tile.
+* AFvFullWave.m: Compares the 2x2 array far-fields from CST full-wave simulations with the theoretical far-fields from analytical array factor.
+* Calc_phase_shift.m: Calculates required excitations for a chosen planar array, using the theory explained in section 2.1.2 of the report.
 
+#### SWE related
+All SWE/VSH related code is contained in this folder. The folder divides into two subfolders: Main (functions) and Scripts.
+
+##### Main (functions)
+Folder containing the SWE/VSH machinery functions. It is divided as:
+* Core (evalSWE.m, farFieldSWE.m, fitSWE.m, legendreNorm.m, loadNearField.m, swfModes.m): Containing the main functions relevant to the SWE/VSH machinery, based on the work of J. Hanssen (source [2] in the report), as explained in section 3 of the report.
+* Legacy VSH (dLegendre_dx.m, forwardVSH, sphHarmDeriv.m, sphHarmDeriv.m, sphHarmConj.m, vshFromSWE.m): Containing more functions relevant to the SWE/ VSH machinery, some files based on the repository of T. Dash (source [7] of the report).
+
+##### Scripts   
 
 
 ### Measurements
