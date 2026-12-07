@@ -1,4 +1,4 @@
-% GP calibration of the 16x16 array kernel from measured near-field scans.
+% GP refinement of the 16x16 array kernel from measured near-field scans.
 %
 % Builds the embedded element library (element-centred SWEs, order Nel, fitted to the
 % 4x4 single-element near fields) and compares it with the measured near field (Ex, Ey
