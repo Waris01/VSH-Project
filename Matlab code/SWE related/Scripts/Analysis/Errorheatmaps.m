@@ -2,11 +2,10 @@
 % 
 % For each near-field file, random subsets of M measured points are fitted with
 % truncation N and the field is reconstructed at ALL points (median over nRep subsets).
-% One figure per file with four panels: (1) MSE in dB (Eq. 4 of the EuMW 2026 VSH
-% paper), (2) median pointwise relative error of |E|, (3) earth mover's distance and
-% (4) KL divergence between the |E|^distExp distributions of GT and reconstruction.
-% Colour scales and contour levels are common to all files. An extra figure shows the
-% mode spectrum (power per degree n, cumulative sum, N90/N99) of each file.
+% One figure per file with four panels: (1), (2) median pointwise relative error of |E|, 
+% (3) earth mover's distance and (4) KL divergence between the |E|^distExp distributions 
+% of GT and reconstruction. Colour scales and contour levels are common to all files. An 
+% extra figure shows the mode spectrum (power per degree n, cumulative sum, N90/N99) of each file.
 %
 % Data:      files{} = enlarged-box CST exports, e.g. 'Nearfield/(30,0).txt'
 % Settings:  files, Nlist, nM/Mmin, nRep, lambda, mseComplex, mseNorm, emdMethod, Nspec
