@@ -1,4 +1,4 @@
-% Scan-state kernel K (J x S) of the 2x2 array and honest tests of its predictions.
+% Scan-state kernel K (J x S) of the 2x2 array and tests of its predictions.
 %
 % Fits SWE coefficients Q(u0,v0) directly with N = Nk for every scan state and stacks them
 % into the kernel K = [Q_1 ... Q_S] (Jk x S). Physical model: K = T*W, with
